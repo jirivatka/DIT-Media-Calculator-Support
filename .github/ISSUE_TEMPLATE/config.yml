@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / how-to
+    url: https://github.com/jirivatka/DIT-Media-Calculator-Support/discussions/new?category=q-a
+    about: For usage questions, please use Discussions → Q&A (searchable, with accepted answers).
+  - name: Idea / feature discussion
+    url: https://github.com/jirivatka/DIT-Media-Calculator-Support/discussions/new?category=ideas
+    about: Have an idea? Start a discussion in Ideas.
