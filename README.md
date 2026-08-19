@@ -12,11 +12,8 @@ and offload time — and exports print‑ready PDF reports.
 
 | Platform | Version | Notes |
 |---|---|---|
-| iPhone & iPad | **1.1.1** (build 8) | Adds full iPhone support alongside iPad |
+| iPhone & iPad | **1.1.2** (build 9) | Full iPhone support, alongside iPad |
 | Mac | **1.1** | Check **DIT Media Calculator ▸ About** for your installed version |
-
-Version **1.1.2** (build 9) — polish fixes for the iPhone/iPad interface — is
-submitted and awaiting Apple review.
 
 One purchase unlocks the app on Mac, iPad, and iPhone under the same Apple ID.
 
