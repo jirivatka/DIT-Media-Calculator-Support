@@ -8,12 +8,13 @@ and offload time — and exports print‑ready PDF reports.
 > ℹ️ The app's source code is kept private. This repository exists **only for
 > support, questions, and feedback**. You'll need a free GitHub account to post.
 
-## 📦 Current versions
+## 📦 Current version
 
-| Platform | Version | Notes |
-|---|---|---|
-| iPhone & iPad | **1.1.2** (build 9) | Full iPhone support, alongside iPad |
-| Mac | **1.1** | Check **DIT Media Calculator ▸ About** for your installed version |
+The latest version is always on the App Store — one listing covers Mac, iPad and iPhone:
+**https://apps.apple.com/app/dit-media-calculator/id6791876002**
+
+To see which version you have installed: on Mac, **DIT Media Calculator ▸ About**;
+on iPhone/iPad, tap the **ⓘ About** button in the toolbar.
 
 One purchase unlocks the app on Mac, iPad, and iPhone under the same Apple ID.
 
